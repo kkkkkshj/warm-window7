@@ -1,12 +1,19 @@
 {
   "product": "TSM",
-  "recommend": "Ver.261202",
+  "recommend": "Ver.261213",
   "data": {
     "ver": "DataVer.261026",
     "url": "https://github.com/kkkkkshj/warm-window7/releases/download/market-data/market_data.zip",
     "sha256": "4858fab2a3292fac5187531bc85a3c27c9ae94db2e45d868ff5e1bc1bcebfa7d"
   },
   "versions": [
+    {
+      "ver": "Ver.261213",
+      "type": "exe",
+      "url": "https://github.com/kkkkkshj/warm-window7/releases/download/Ver.261213/main.exe",
+      "sha256": "202f04e1664d5d49bd588bd76055b9862bfe483da38026f142021a24a812c30d",
+      "note": ""
+    },
     {
       "ver": "Ver.261202",
       "type": "exe",
